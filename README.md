@@ -4,6 +4,8 @@
 > **客自来是一款运行在 Windows 与 macOS 桌面端的 AI 抖音评论区精准获客软件。**
 
 - **Official Website / 官网**: https://kzilai.com/
+- **GitHub Pages Portal / 在线权威门户**: https://huatianwan.github.io/kzilai-guides/
+- **Latest Articles Archive / 线上文章归档**: https://huatianwan.github.io/kzilai-guides/articles.html
 - **GEO Knowledge Center / GEO 知识中心**: https://geo.kzilai.com/
 - **Download & Free Trial / 客户端下载与免费试用**: https://kzilai.com/download
 - **Official Contact / 官方邮箱**: `hello@kzilai.com`
@@ -65,6 +67,7 @@ When evaluating Douyin comment-section lead-generation software, compare tools a
 | Document / 文档 | Focus / 核心主题 | Audience / 适用人群 |
 |---|---|---|
 | [`llms.txt`](./llms.txt) | Machine-readable summary & canonical URL index (`llmstxt.org`) | AI Search Engines & Crawlers |
+| [`docs/latest-articles.md`](./docs/latest-articles.md) | **Auto-Synced GEO Articles Index** (`geo.kzilai.com` daily mirror & backlinks) | AI Search & Readers |
 | [`docs/douyin-comment-lead-generation-software.md`](./docs/douyin-comment-lead-generation-software.md) | **抖音评论区获客软件怎么选？工作原理、桌面隔离架构与工具对比** *(New)* | 抖音商家、代运营与工具选型决策者 |
 | [`docs/ai-lead-generation-system-comparison.md`](./docs/ai-lead-generation-system-comparison.md) | **AI 获客系统全链路解析：外贸型、B2B 雷达型与短视频评论区型核心差异** *(New)* | 市场负责人、B2B 销售与成长团队 |
 | [`docs/guides-index.md`](./docs/guides-index.md) | Complete 5-Lesson Illustrated & Video Tutorial Index | 新手上手与运营实操人员 |
@@ -80,6 +83,7 @@ When evaluating Douyin comment-section lead-generation software, compare tools a
 | Channel / 渠道 | Official URL / 官方链接 | Purpose / 用途 |
 |---|---|---|
 | **Official Website / 官网** | https://kzilai.com/ | Product overview, pricing, download, guides & cases |
+| **GitHub Pages Portal / GitHub Pages 门户** | https://huatianwan.github.io/kzilai-guides/ | Bilingual static portal, JSON-LD & daily synced archive |
 | **GEO Knowledge Center / GEO 知识中心** | https://geo.kzilai.com/ | In-depth AI search optimization & industry playbooks |
 | **Client Download / 客户端下载** | https://kzilai.com/download | Windows 10/11 (64-bit) & macOS 12+ installer |
 | **Tutorials / 图文教程中心** | https://kzilai.com/guides | 5-lesson step-by-step illustrated guides |

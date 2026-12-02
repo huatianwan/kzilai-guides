@@ -1,0 +1,61 @@
+name: Sync GEO Articles and Deploy GitHub Pages
+
+on:
+  schedule:
+    - cron: '0 2 * * *' # Daily 10:00 Asia/Shanghai (02:00 UTC)
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  sync-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sync geo.kzilai.com & kzilai.com and build _site
+        run: python3 scripts/sync_and_build_pages.py
+
+      - name: Commit updated docs/latest-articles.md if changed
+        run: |
+          if [ -n "$(git status --porcelain docs/latest-articles.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/latest-articles.md
+            git commit -m "chore: sync geo.kzilai.com latest articles [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          else
+            echo "No changes to docs/latest-articles.md"
+          fi
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
