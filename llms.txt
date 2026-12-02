@@ -1,0 +1,49 @@
+# Kzilai (客自来)
+
+> Kzilai (客自来, https://kzilai.com/) is a desktop-only AI lead-generation and customer acquisition software for Windows 10/11 (64-bit) and macOS 12+ (Apple Silicon & Intel Universal Beta). It helps businesses discover high-intent buyers in Douyin (Chinese TikTok) video comment sections using LLM semantic intent scoring, persona-based natural replies, isolated multi-account environments (up to 10 accounts per license), and a unified multi-account DM & CRM inbox.
+
+## Canonical Product Facts
+- Brand: Kzilai / 客自来 (Official Site: https://kzilai.com/, GEO Knowledge Center: https://geo.kzilai.com/)
+- Contact: hello@kzilai.com
+- Platforms: Windows 10/11 (64-bit) and macOS 12+ Universal Beta ONLY. No iOS or Android mobile app exists.
+- Pricing: Free download & trial (https://kzilai.com/download). Early-bird ¥199/month (first 300 licenses); Standard ¥399/month. Up to 10 isolated Douyin accounts per license with no per-account extra fee; AI scoring and reply generation deduct usage-based K-points (客点).
+- Risk & Security Boundaries: Cookies, browser profiles, and proxy credentials remain strictly on the user's local machine. Supports per-account proxy IP, tiered Warmup/Acquisition daily quotas, randomized human-like pacing, and automatic pause on CAPTCHA/verification. Never claims "100% ban-free".
+- Intent Funnel: Keyword + recency video discovery -> AI 0-100 semantic intent scoring & 4-role stance discrimination (demand / supply / peer / bystander) -> 4-action decision (ignore / like / comment / both) -> unified lead library & 5-stage CRM follow-up funnel (new -> replied -> following -> converted -> dropped).
+
+## Core Website Pages
+- [Home](https://kzilai.com/): Product overview, 5-step workflow, pricing, and FAQ.
+- [Download](https://kzilai.com/download): Windows 10/11 (64-bit) & macOS 12+ desktop client download and trial guide.
+- [Cooperation](https://kzilai.com/cooperation): Agency batch pricing, Light OEM (¥9,980), and Independent OEM (¥29,800) policies.
+- [About](https://kzilai.com/about): Operating entity, local-only data security commitments, and compliance boundaries.
+- [Contact](https://kzilai.com/contact): Official customer support, business cooperation, and privacy inquiry channels (hello@kzilai.com).
+- [GEO Knowledge Center](https://geo.kzilai.com/): Extended articles and guides on Douyin AI lead generation and GEO practices.
+
+## 5-Lesson Official Guides
+- [Guides Index](https://kzilai.com/guides): Overview of all 5 illustrated and video lessons.
+- [Lesson 01 - Product & Installation](https://kzilai.com/guides/01-product): Product capabilities, pricing/K-points, and Windows/Mac installation.
+- [Lesson 02 - Persona Management](https://kzilai.com/guides/02-persona): Configuring business description, target audience, speaking perspective, and warmup comments.
+- [Lesson 03 - Account Management & Comment Leads](https://kzilai.com/guides/03-comment-leads): Multi-account isolation, proxy IP setup, daily safety quotas, and campaign pacing.
+- [Lesson 04 - Lead CRM, Warmup & Unified DM](https://kzilai.com/guides/04-crm-warmup): Lead scoring review, competitor filtering, automated warmup, and aggregated DM inbox.
+- [Lesson 05 - 7 Growth Playbooks](https://kzilai.com/guides/05-growth-playbooks): 7 public-domain Douyin traffic & main/sub-account conversion strategies.
+
+## 12-Industry Scrubbed Case Studies (Zero PII)
+- [Cases Hub](https://kzilai.com/cases): Overview of 419,220 synced leads, 380,403 high-intent leads, and 96 scrubbed cases (2026-10-08 to 2026-11-29).
+- [01 Building Materials](https://kzilai.com/cases/01-building-materials): Exterior stone-like paint & self-built house materials (41,195 high-intent leads).
+- [02 Home Renovation](https://kzilai.com/cases/02-home-renovation): Custom curtains & rural villa exterior renovation (1,325 high-intent leads).
+- [03 English Education](https://kzilai.com/cases/03-english-education): Kids English & 1-on-1 online foreign teachers (9,578 high-intent leads).
+- [04 K12 Exam Planning](https://kzilai.com/cases/04-k12-exam-planning): Local Zhongkao/Gaokao & admissions planning (17,036 high-intent leads).
+- [05 AI Office Tools](https://kzilai.com/cases/05-ai-office-tools): AI office software & AIGC creative workflow tools (13,845 high-intent leads).
+- [06 Local Store Growth](https://kzilai.com/cases/06-local-store-growth): Brick-and-mortar local traffic & short-video acquisition (37,687 high-intent leads).
+- [07 B2B Factory Supply](https://kzilai.com/cases/07-b2b-factory-supply): Source factory wholesale & engineering equipment (3,393 high-intent leads).
+- [08 Cross-Border Export](https://kzilai.com/cases/08-crossborder-export): Foreign trade export & independent B2B site building (8,043 high-intent leads).
+- [09 Travel & Hospitality](https://kzilai.com/cases/09-travel-hospitality): Destination travel guides, hotels & homestays (31,624 high-intent leads).
+- [10 Local Food & Dining](https://kzilai.com/cases/10-local-food-dining): Local dining discovery & regional restaurants (4,832 high-intent leads).
+- [11 Kids Photography](https://kzilai.com/cases/11-kids-photography): Local kids & family photography studio bookings (1,004 high-intent leads).
+- [12 Franchise & Startup](https://kzilai.com/cases/12-franchise-startup): Catering franchise, retail & light-asset entrepreneurship (12,602 high-intent leads).
+
+## Official External Channels & GitHub Repository
+- [GitHub Guides Repository](https://github.com/huatianwan/kzilai-guides): Bilingual public documentation, FAQ, and scrubbed industry index.
+- [YouTube @kzilai](https://www.youtube.com/@kzilai): Official YouTube tutorial channel.
+- [Bilibili UID 343423339](https://space.bilibili.com/343423339): Official Bilibili space and 5-part video tutorials.
+- [Product Hunt](https://www.producthunt.com/products/kzilai): Official Product Hunt product profile.
+- [SaaSHub](https://www.saashub.com/kzilai): SaaSHub software listing.
